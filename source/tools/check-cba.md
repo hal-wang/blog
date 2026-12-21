@@ -1,6 +1,6 @@
 ---
 layout: "tools"
-title: "阿里云资源检查"
+title: "篮协腾讯云资源检查"
 date: 2025-05-16 23:24:00
 ---
 
@@ -23,17 +23,18 @@ date: 2025-05-16 23:24:00
   <script>
     !(() => {
       document.getElementById("loginBtn").onclick = async ()=>{
-          window.open("https://account.aliyun.com/login/login.htm", "_blank");
+          window.open("https://cloud.tencent.com/login/subAccount", "_blank");
       };
       
       document.getElementById("startBtn").onclick = async () => {
         const urls = `
-          https://m.console.aliyun.com/ecs/cn-beijing/instances/i-2ze5xduwlgrsvfx2612k/monitor
-          https://m.console.aliyun.com/ecs/cn-beijing/instances/i-2ze1vfjj2spayf2x7n78/monitor
-          https://m.console.aliyun.com/ecs/cn-beijing/instances/i-2ze88tmjbxtca1rgcea0/monitor
-          https://m.console.aliyun.com/ecs/cn-beijing/instances/i-2ze0x2857b1asoiut5l4/monitor
-          https://m.console.aliyun.com/appmonitor/rds/monitor-list?regionId=cn-beijing&instanceId=rm-2zev2k7bcksnm8769
-          https://m.console.aliyun.com/redis/cn-beijing/basic-list/r-2zem9dminsf4nu8w2r/monitor`
+          https://console.cloud.tencent.com/cdb/instance/detail?ins=8-cdb-b28cg5ri&rid=8&tab=monitor
+          https://console.cloud.tencent.com/cdb/instance/detail?ins=8-cdb-ezkintla&rid=8&tab=monitor
+          https://console.cloud.tencent.com/cvm/instance/detail?searchParams=rid%3D8&rid=8&id=ins-hzrik9zd&tab=monitor
+          https://console.cloud.tencent.com/cvm/instance/detail?searchParams=rid%3D8&rid=8&id=ins-kajjzymd&tab=monitor
+          https://www.cba.net.cn/competition/index.html#/?matchId=2786
+          https://www.cba.net.cn/cbasy/index.jhtml?competitionId=54&seasonId=2275
+          `
           .split("\n")
           .map((x) => x.trim())
           .filter((x) => !!x);
