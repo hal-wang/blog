@@ -32,8 +32,6 @@ date: 2025-05-16 23:24:00
           https://console.cloud.tencent.com/cdb/instance/detail?ins=8-cdb-ezkintla&rid=8&tab=monitor
           https://console.cloud.tencent.com/cvm/instance/detail?searchParams=rid%3D8&rid=8&id=ins-hzrik9zd&tab=monitor
           https://console.cloud.tencent.com/cvm/instance/detail?searchParams=rid%3D8&rid=8&id=ins-kajjzymd&tab=monitor
-          https://www.cba.net.cn/competition/index.html#/?matchId=2786
-          https://www.cba.net.cn/cbasy/index.jhtml?competitionId=54&seasonId=2275
           `
           .split("\n")
           .map((x) => x.trim())

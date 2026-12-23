@@ -7,3 +7,6 @@ dist/
 .deploy*/
 
 source/guide/index.md
+
+*.local
+*.local.*
